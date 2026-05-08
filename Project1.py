@@ -9,12 +9,12 @@ from email.message import EmailMessage
 import ssl
 import smtplib
 
-email_sender = "novamaster600@gmail.com"
-email_password = "uwcc uxss wcog ioti"  # ⚠️ ISKO IMMEDIATELY CHANGE KARO!
+email_sender = "enter your email"
+email_password = ""  # enter you email password
 
-email_receiver = "sagarvishwakarma2993@gmail.com"
+email_receiver = "" # enter your receiver email
 
-subject = "Hey i am vikku "
+subject = "Hey i am vikas"
 body = """
 Hey sagar I am Nova master I am testing my Email sender project. And you are my part of experement.
 Thish is very good project where you send email to another by using python. you must also make this project. If you want to make this project so contact me
